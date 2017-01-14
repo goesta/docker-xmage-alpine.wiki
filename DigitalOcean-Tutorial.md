@@ -1,9 +1,8 @@
 # Running xmage on DigitalOcean
 
-DigitalOcean droplets are a nice and easy way to run an xmage server. A small xmage server runs fine on the 10$ droplet. Thats only 0.015$ per hour.# 
+DigitalOcean droplets are a nice and easy way to run an xmage server. A small xmage server runs fine on the 10$ droplet. Thats only 0.015$ per hour.
 
 If you don't have an Account you can use [this referral link](https://m.do.co/c/e8a3e80286af) and you will get 10$ credit for free.
-https://m.do.co/c/e8a3e80286af
 
 1. Go to the Droplets Tap and click on the **Create Droplet** button.
 2. Click on **One-click apps** and select the latest Docker Image.
